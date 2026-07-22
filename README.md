@@ -1,4 +1,4 @@
-## Hi there 👋
+
 <div align="center">
 
 <img src="https://github.com/Griffinbyte-droid.png" width="120" style="border-radius:50%;" alt="Cree Griffin"/>
