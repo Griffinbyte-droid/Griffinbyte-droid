@@ -8,7 +8,6 @@
 *Help Desk Technician | Network Technician | IT Support Specialist | Entry-Level Cybersecurity Analyst | Desktop Support Technician | Junior SOC Analyst*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0969da?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cree-griffin-71a495210/)
-[![GitHub](https://img.shields.io/badge/GitHub-@Griffinbyte-droid-0969da?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Griffinbyte-droid)
 [![Email](https://img.shields.io/badge/Email-Contact-0969da?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nebraska203@gmail.com)
 ![🎖️ Veteran](https://img.shields.io/badge/%F0%9F%8E%96%EF%B8%8F%20Veteran-0969da?style=for-the-badge)
 ![🔒 Eligible Security Clearance](https://img.shields.io/badge/%F0%9F%94%92%20Eligible%20Security%20Clearance-Secret-0969da?style=for-the-badge)
