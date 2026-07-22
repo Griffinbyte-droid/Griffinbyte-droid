@@ -28,8 +28,14 @@ Dedicated IT Professional and military Cyber Security Operations veteran with pr
 **🖥️ CompTIA A+ Essentials:**
 `Hardware & Operating Systems` • `Networking Settings (IPv4)` • `Client Virtualization` • `Command Line Diagnostics (CLI)` • `Malware Remediation Best Practices` • `Troubleshooting & Boot Recovery`
 
+**🌐 CompTIA Network+ Infrastructure:**
+`OSI Layer Architecture` • `Routing & Switching Concepts` • `VLANs & 802.1Q Trunking` • `DHCP & DNS Implementation` • `Network Hardening & ACLs` • `Wireshark Packet Analysis`
+
 **🛡️ CompTIA Security+ Defense:**
 `Threat Vectors & Vulnerability Scans` • `Server Hardening (Win/Linux)` • `Active Directory & IAM` • `Public Key Infrastructure (PKI)` • `Symmetric/Asymmetric Cryptography` • `Firewall Access Control Policies`
+
+**🔍 CompTIA CySA+ SecOps & Analytics:**
+`Splunk SIEM Log Analysis` • `Threat Intelligence Hunting` • `MITRE ATT&CK Mapping` • `CVSS Risk Calculator Scoring` • `Digital Forensics Imaging` • `Incident Response Playbooks`
 
 ---
 
@@ -57,11 +63,11 @@ Dedicated IT Professional and military Cyber Security Operations veteran with pr
 
 | Lab # | Hands-On Module Title | Status |
 |---|---|---|
-| Lab 2.1 | Managing Windows Devices via GUI & Command Line Interface | ⏳ In Progress |
-| Lab 2.2 | Managing Linux & macOS Operating Systems | ⏳ In Progress |
-| Lab 2.3 | Authentication, Password Policies, & Local Account Security | ⏳ In Progress |
-| Lab 2.4 | Malware Removal & Threat Remediation Best Practices | ⏳ In Progress |
-| Lab 2.5 | Data Backup Strategies & System Disaster Recovery | ⏳ In Progress |
+| Lab 2.1 | Managing Windows Devices via GUI & Command Line Interface | ✅ Complete |
+| Lab 2.2 | Managing Linux & macOS Operating Systems | ✅ Complete |
+| Lab 2.3 | Authentication, Password Policies, & Local Account Security | ✅ Complete |
+| Lab 2.4 | Malware Removal & Threat Remediation Best Practices | ✅ Complete |
+| Lab 2.5 | Data Backup Strategies & System Disaster Recovery | ✅ Complete |
 
 </details>
 
@@ -72,11 +78,11 @@ Dedicated IT Professional and military Cyber Security Operations veteran with pr
 
 | Lab # | Hands-On Module Title | Status |
 |---|---|---|
-| Lab 3.1 | OSI Model Encapsulation & Network Appliance Functionality | ⏳ In Progress |
-| Lab 3.2 | IPv4 Custom Subnetting, VLSM, & Network Services (DHCP/DNS) | ⏳ In Progress |
-| Lab 3.3 | VLAN Configuration, 802.1Q Trunking, & STP | ⏳ In Progress |
-| Lab 3.4 | Routing Concepts (Static, OSPF, BGP) & Cloud Virtual Networking | ⏳ In Progress |
-| Lab 3.5 | Network Hardening, Multi-Layered Authentication, & Wireshark Diagnostics | ⏳ In Progress |
+| Lab 3.1 | OSI Model Encapsulation & Network Appliance Functionality | ✅ Complete |
+| Lab 3.2 | IPv4 Custom Subnetting, VLSM, & Network Services (DHCP/DNS) | ✅ Complete |
+| Lab 3.3 | VLAN Configuration, 802.1Q Trunking, & STP | ✅ Complete |
+| Lab 3.4 | Routing Concepts (Static, OSPF, BGP) & Cloud Virtual Networking | ✅ Complete |
+| Lab 3.5 | Network Hardening, Multi-Layered Authentication, & Wireshark Diagnostics | ✅ Complete |
 
 </details>
 
@@ -87,11 +93,11 @@ Dedicated IT Professional and military Cyber Security Operations veteran with pr
 
 | Lab # | Hands-On Module Title | Status |
 |---|---|---|
-| Lab 4.1 | Threat Vectors, Open Port Audits, & Application Vulnerability Scanning | ⏳ In Progress |
-| Lab 4.2 | Analyzing Malicious Activity (Brute Force, Command Injection, SYN Flood) | ⏳ In Progress |
-| Lab 4.3 | Windows & Linux Server Hardening & Active Directory IAM Provisioning | ⏳ In Progress |
-| Lab 4.4 | Cryptographic Solutions, CSR Approvals, & Digital Signatures | ⏳ In Progress |
-| Lab 4.5 | SecOps Automation Scripting & L2TP/IPsec VPN Server Deployment | ⏳ In Progress |
+| Lab 4.1 | Threat Vectors, Open Port Audits, & Application Vulnerability Scanning | ✅ Complete |
+| Lab 4.2 | Analyzing Malicious Activity (Brute Force, Command Injection, SYN Flood) | ✅ Complete |
+| Lab 4.3 | Windows & Linux Server Hardening & Active Directory IAM Provisioning | ✅ Complete |
+| Lab 4.4 | Cryptographic Solutions, CSR Approvals, & Digital Signatures | ✅ Complete |
+| Lab 4.5 | SecOps Automation Scripting & L2TP/IPsec VPN Server Deployment | ✅ Complete |
 
 </details>
 
@@ -102,10 +108,10 @@ Dedicated IT Professional and military Cyber Security Operations veteran with pr
 
 | Lab # | Hands-On Module Title | Status |
 |---|---|---|
-| Lab 5.1 | Threat Intelligence Hunting, IOC Sharing, & MITRE ATT&CK Mapping | ⏳ In Progress |
-| Lab 5.2 | Vulnerability Scanning, CVSS Calculator Risk Scoring, & Patch Management | ⏳ In Progress |
-| Lab 5.3 | Splunk SIEM Log Collection, Anomaly Detection, & Vulnerability Reporting | ⏳ In Progress |
-| Lab 5.4 | Automating Windows/Linux Log Telemetry Monitoring via PowerShell Scripts | ⏳ In Progress |
-| Lab 5.5 | Incident Response Playbook Reviews, Splunk Alerting, & Forensic Imaging | ⏳ In Progress |
+| Lab 5.1 | Threat Intelligence Hunting, IOC Sharing, & MITRE ATT&CK Mapping | ✅ Complete |
+| Lab 5.2 | Vulnerability Scanning, CVSS Calculator Risk Scoring, & Patch Management | ✅ Complete |
+| Lab 5.3 | Splunk SIEM Log Collection, Anomaly Detection, & Vulnerability Reporting | ✅ Complete |
+| Lab 5.4 | Automating Windows/Linux Log Telemetry Monitoring via PowerShell Scripts | ✅ Complete |
+| Lab 5.5 | Incident Response Playbook Reviews, Splunk Alerting, & Forensic Imaging | ✅ Complete |
 
 </details>
