@@ -19,7 +19,7 @@
 
 ## 💼 Professional Summary
 
-_Add your professional summary on the left._
+Dedicated IT Professional and military Cyber Security Operations veteran with proven experience managing enterprise network infrastructure, virtualization, and mission-critical systems. Expert in server hardware deployment, VMware ESXi environments, network administration, and facility technology integration. Recognized for rapid disaster recovery, infrastructure modernization, and reliable end-user support in high-accountability environments.
 
 ---
 
@@ -109,18 +109,3 @@ _Add your professional summary on the left._
 | Lab 5.5 | Incident Response Playbook Reviews, Splunk Alerting, & Forensic Imaging | ⏳ In Progress |
 
 </details>
-
-<!--
-**Griffinbyte-droid/Griffinbyte-droid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
